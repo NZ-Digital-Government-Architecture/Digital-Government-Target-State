@@ -1,0 +1,10 @@
+
+# 1 Overview
+
+People should be able to tell government what they are trying to achieve without first working out which agencies they need to deal with. The Digital Government Target State (DGTS) seeks to make services work together around a person’s circumstances. This paper examines how AI could support that ambition by helping people discover relevant services, understand their options and work through the next steps, even when a conversation that begins with one agency turns into a journey involving several.
+
+A conversational interface alone cannot deliver a “meet the customer where they are” experience. Any available assistant needs to find relevant services, draw on authoritative information from an agency or agencies and, where permitted, ask an accountable/responsible agency to perform an action. The proposed architecture allows agencies to retain their own channels and customer relationships while reusing shared AI and journey coordination capabilities. Digital public infrastructure (DPI) supports discovery and trusted access, so each channel does not need its own integration with every participating agency.
+
+**AI helps people navigate services - agencies remain responsible for decisions and actions.** AI can interpret what a person is asking, plan next steps and explain outcomes. Where an assessment, calculation or transaction requires an authoritative result, the assistant uses the responsible agency’s service rather than inferring the result itself. Access to information and requests for action remain subject to the relevant authority and policy checks. Shared AI does not become a central decision-maker or a new system of record.
+
+This paper is working material within the broader DGTS architecture. It complements the agency-to-DPI seam paper that describes how agency capabilities can be made available through a trusted boundary. This one examines how AI can use those capabilities to support a joined-up journey without shifting accountability away from agencies.
