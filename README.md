@@ -13,7 +13,7 @@ This publication translates the DGTS vision into a system-wide architecture that
 
 It describes the principles, capabilities, responsibilities and architectural patterns needed to support a connected digital government ecosystem, where agencies retain accountability for their services and decisions while working together through shared infrastructure, standards and trusted interoperability.
 
-Building on the February 2026 conceptual architecture, this release provides a more detailed definition of the logical Digital Government Target State. The architecture has been shaped through collaboration with the Government Enterprise Architecture Group (GEAG). A series of cross-agency workshops used real-world customer journeys to test emerging design decisions, explore trade-offs and identify opportunities for shared approaches.
+Building on the [Conceptual DGTS published in February 2026](https://www.digital.govt.nz/digital-government/digitising-government-programme-dgp/digital-target-state), this release provides a more detailed definition of the logical Digital Government Target State. The architecture has been shaped through collaboration with the Government Enterprise Architecture Group (GEAG). A series of cross-agency workshops used real-world customer journeys to test emerging design decisions, explore trade-offs and identify opportunities for shared approaches.
 
 The result is an evolving architecture intended to help agencies understand the direction, inform their own planning and investment decisions, and contribute to a more coherent digital government.
 
