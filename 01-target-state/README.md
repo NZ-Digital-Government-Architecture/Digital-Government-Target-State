@@ -258,11 +258,11 @@ This publication establishes the logical architecture and its principal decision
   - [24.7 Immediate development priorities](24-standards-patterns-assets.md#247-immediate-development-priorities)
 
 - [25. Transition to realisation and delivery](25-transition-to-realisation.md)
-  - [25.1 25.1            From architecture to viable services](25-transition-to-realisation.md#251-251-from-architecture-to-viable-services)
-  - [25.2 25.2            Confirming direction through architecture review](25-transition-to-realisation.md#252-252-confirming-direction-through-architecture-review)
-  - [25.3 25.3            Agreeing what to fund and build](25-transition-to-realisation.md#253-253-agreeing-what-to-fund-and-build)
-  - [25.4 25.4            Delivering, testing and scaling](25-transition-to-realisation.md#254-254-delivering-testing-and-scaling)
-  - [25.5 25.5            Feeding delivery evidence back into the architecture](25-transition-to-realisation.md#255-255-feeding-delivery-evidence-back-into-the-architecture)
+  - [25.1 From architecture to viable services](25-transition-to-realisation.md#251-251-from-architecture-to-viable-services)
+  - [25.2 Confirming direction through architecture review](25-transition-to-realisation.md#252-252-confirming-direction-through-architecture-review)
+  - [25.3 Agreeing what to fund and build](25-transition-to-realisation.md#253-253-agreeing-what-to-fund-and-build)
+  - [25.4 Delivering, testing and scaling](25-transition-to-realisation.md#254-254-delivering-testing-and-scaling)
+  - [25.5 Feeding delivery evidence back into the architecture](25-transition-to-realisation.md#255-255-feeding-delivery-evidence-back-into-the-architecture)
 
 - [26. Architecture governance](26-architecture-governance.md)
   - [26.1 Coordinated architecture governance](26-architecture-governance.md#261-coordinated-architecture-governance)
